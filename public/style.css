@@ -1,0 +1,61 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0d0d0d;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1a1a1a;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #00ffea;
+}
+
+main {
+  padding: 2rem;
+}
+
+#tickers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.ticker {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.ticker:hover {
+  transform: scale(1.05);
+}
+
+.ticker a {
+  color: #00ffea;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.ticker p {
+  margin: 0.5rem 0 0;
+  color: #aaa;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid #333;
+  color: #aaa;
+}
